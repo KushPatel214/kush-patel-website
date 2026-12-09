@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Kush Patel — Technology & Digital Solutions">
+  <title>Kush Patel | Technology & Digital Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#121212;--gold:#d8b66a;--gold2:#f3dfaa;--muted:#a7a7a7;--line:#29251b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f4ec;font-family:"DM Sans",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#090909eF;backdrop-filter:blur(12px);border-bottom:1px solid #242016}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:18px}
+    .brand{font-family:"Playfair Display",serif;color:var(--gold2);font-size:25px;letter-spacing:2px}.navlinks{display:flex;gap:22px;color:#ddd;font-size:13px}
+    .navlinks a:hover,.gold{color:var(--gold2)}.menu{display:none;background:none;border:1px solid #4a4029;color:var(--gold2);padding:8px 12px;border-radius:8px}
+    .hero{padding:105px 0 85px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 30%,#3a2c142e,transparent 40%)}
+    .eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:11px;font-weight:700}
+    h1{font:600 clamp(48px,8vw,88px)/1.02 "Playfair Display",serif;margin:20px 0;max-width:800px}
+    h1 span{color:var(--gold2)}.lead{max-width:650px;color:#c2c0ba;font-size:17px;line-height:1.8}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{padding:13px 20px;border-radius:6px;font-weight:700;font-size:13px;letter-spacing:.4px;border:1px solid var(--gold);display:inline-flex;align-items:center;justify-content:center}
+    .btn.primary{background:linear-gradient(135deg,#f1d99c,#b58a3d);color:#17130b;border:0}.btn.secondary{color:var(--gold2)}
+    section{padding:78px 0}.section-head{margin-bottom:30px}.section-head h2{font:600 clamp(32px,5vw,48px) "Playfair Display",serif;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7;max-width:650px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.panel{background:linear-gradient(145deg,#151515,#0f0f0f);border:1px solid #2a261d;border-radius:14px;padding:28px}
+    .panel p{color:#c3c0b8;line-height:1.8}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{border:1px solid #332b1c;border-radius:10px;padding:20px}.stat strong{display:block;color:var(--gold2);font:600 26px "Playfair Display";margin-bottom:6px}.stat span{color:var(--muted);font-size:12px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service{padding:24px;background:var(--panel);border:1px solid #2a261d;border-radius:12px;min-height:190px}.service .num{color:var(--gold);font-size:12px;letter-spacing:2px}.service h3{font:600 21px "Playfair Display";margin:16px 0 10px}.service p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{border-top:1px solid var(--gold);padding:18px 4px}.step b{color:var(--gold2);font:600 24px "Playfair Display"}.step h3{margin:10px 0 6px}.step p{color:var(--muted);font-size:13px;line-height:1.7}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-list{display:grid;gap:12px}.contact-item{padding:16px;border:1px solid #30291d;border-radius:9px;color:#e9e2d2}.contact-item small{display:block;color:var(--muted);margin-bottom:5px}
+    footer{border-top:1px solid #29251b;padding:28px 0;color:#8f8b82;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .note{font-size:12px;color:#8f8b82;line-height:1.6}.tag{display:inline-block;border:1px solid #4a3b20;color:var(--gold2);border-radius:99px;padding:7px 11px;font-size:11px;margin:5px 5px 0 0}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:75px;left:0;right:0;background:#101010;padding:20px 5%;flex-direction:column;border-bottom:1px solid #332b1c}.navlinks.open{display:flex}.menu{display:block}.hero{padding:75px 0 65px}.about-grid,.contact-grid{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.services{grid-template-columns:1fr}.panel{padding:22px}.lead{font-size:15px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home" id="brandName">KP.</a>
+  <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#process">How I Work</a><a href="#contact">Contact</a></div>
+  <button class="menu" id="menuBtn" aria-label="Open menu">Menu</button>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap">
+    <div class="eyebrow" id="heroEyebrow">Independent Professional • Surat, India</div>
+    <h1>Ideas into <span>digital</span><br>experiences.</h1>
+    <p class="lead" id="introText">I help individuals and businesses with practical digital, technology and creative solutions — from building an online presence to setting up devices and exploring connected projects.</p>
+    <div class="actions"><a class="btn primary" id="whatsappHero" href="#" target="_blank" rel="noopener">Let's Talk</a><a class="btn secondary" href="#services">Explore Services</a></div>
+    <div style="margin-top:28px"><span class="tag">Technology</span><span class="tag">Digital Solutions</span><span class="tag">Creative Projects</span></div>
+  </div></section>
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">A little introduction</div><h2>About <span class="gold" id="aboutName">Kush Patel</span></h2><p id="aboutText">A curious technology and digital professional focused on learning, building and helping people solve everyday digital challenges.</p></div>
+    <div class="about-grid"><div class="panel"><h3 class="gold">What I believe in</h3><p>Clear communication, practical solutions and continuous learning. Every project starts with understanding what you need and finding a useful way to deliver it.</p></div>
+    <div class="stats"><div class="stat"><strong>01</strong><span>Understand your needs</span></div><div class="stat"><strong>02</strong><span>Plan the right solution</span></div><div class="stat"><strong>03</strong><span>Build with care</span></div><div class="stat"><strong>04</strong><span>Support & improve</span></div></div></div>
+  </div></section>
+  <section id="services" style="background:#0d0d0d"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">What I can help with</div><h2>Services</h2><p>Choose the service you need. The exact scope, price and delivery time can be discussed before starting.</p></div>
+    <div class="services" id="servicesGrid"></div>
+    <p class="note" style="margin-top:18px">Note: Services should be listed only if you are currently able and qualified to provide them. Security work is limited to systems you own or have explicit permission to test.</p>
+  </div></section>
+  <section id="process"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Simple & transparent</div><h2>How I Work</h2><p>A straightforward process, so you know what happens next.</p></div>
+    <div class="process"><div class="step"><b>01</b><h3>Connect</h3><p>Tell me what you need and what result you want.</p></div><div class="step"><b>02</b><h3>Plan</h3><p>We agree on the scope, timeline and cost before work begins.</p></div><div class="step"><b>03</b><h3>Deliver</h3><p>I work on the agreed solution and share the outcome with you.</p></div></div>
+  </div></section>
+  <section id="contact" style="background:#0d0d0d"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Start a conversation</div><h2>Let's connect.</h2><p>Have a project or need help with a digital or technology task? Reach out using the details below.</p></div>
+    <div class="contact-grid"><div class="panel"><h3 class="gold">Contact details</h3><div class="contact-list" id="contactList"></div></div><div class="panel"><h3 class="gold">Ready to discuss a project?</h3><p>Send a short message with what you need. I’ll get back to you as soon as possible.</p><a class="btn primary" id="whatsappBottom" href="#" target="_blank" rel="noopener">Message on WhatsApp</a><p class="note" style="margin-top:18px">Please replace the sample contact details in <b>data.js</b> before publishing your website.</p></div></div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-row"><span id="footerName">© Kush Patel</span><span>Technology & Digital Solutions</span><span>Made with care.</span></div></footer>
+<script src="data.js"></script>
+<script>
+  const d = window.SITE_DATA;
+  const $ = id => document.getElementById(id);
+  $('brandName').textContent = d.initials || 'KP.';
+  $('heroEyebrow').textContent = d.eyebrow || 'Independent Professional • Surat, India';
+  $('introText').textContent = d.intro;
+  $('aboutName').textContent = d.name;
+  $('aboutText').textContent = d.about;
+  $('footerName').textContent = '© ' + d.name;
+  const wa = d.whatsapp ? 'https://wa.me/' + d.whatsapp.replace(/\D/g,'') : '#contact';
+  $('whatsappHero').href = wa; $('whatsappBottom').href = wa;
+  $('servicesGrid').innerHTML = d.services.map((s,i)=>`<article class="service"><div class="num">SERVICE 0${i+1}</div><h3>${s.title}</h3><p>${s.description}</p></article>`).join('');
+  const contacts = [
+    ['WhatsApp', d.whatsapp ? '+'+d.whatsapp.replace(/\D/g,'') : 'Add your number in data.js', wa],
+    ['Email', d.email || 'Add your email in data.js', d.email ? 'mailto:'+d.email : '#'],
+    ['Instagram', d.instagram || 'Add your Instagram in data.js', d.instagramUrl || '#'],
+    ['LinkedIn', d.linkedin || 'Add your LinkedIn in data.js', d.linkedinUrl || '#']
+  ].filter(x=>x[1] && x[1] !== '—');
+  $('contactList').innerHTML = contacts.map(c=>`<a class="contact-item" href="${c[2]}" target="_blank" rel="noopener"><small>${c[0]}</small>${c[1]}</a>`).join('');
+  $('menuBtn').addEventListener('click',()=> $('navlinks').classList.toggle('open'));
+  $('navlinks').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=> $('navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
